@@ -23,6 +23,7 @@ Theas are my Leed code DSA problems
 | [0160-intersection-of-two-linked-lists](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0283-move-zeroes](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0283-move-zeroes) |
 | [0844-backspace-string-compare](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0844-backspace-string-compare) |
+| [0876-middle-of-the-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Stack
 |  |
 | ------- |
@@ -179,6 +180,7 @@ Theas are my Leed code DSA problems
 | [0206-reverse-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0328-odd-even-linked-list) |
 | [0707-design-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0707-design-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0876-middle-of-the-linked-list) |
 ## Hash Table
 |  |
 | ------- |
