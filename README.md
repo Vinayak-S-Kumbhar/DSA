@@ -25,6 +25,7 @@ Theas are my Leed code DSA problems
 | [0283-move-zeroes](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0283-move-zeroes) |
 | [0844-backspace-string-compare](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0876-middle-of-the-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Stack
 |  |
 | ------- |
@@ -46,6 +47,7 @@ Theas are my Leed code DSA problems
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1544-make-the-string-great](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/1544-make-the-string-great) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Simulation
 |  |
@@ -184,6 +186,7 @@ Theas are my Leed code DSA problems
 | [0328-odd-even-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0328-odd-even-linked-list) |
 | [0707-design-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/0876-middle-of-the-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Vinayak-S-Kumbhar/DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Hash Table
 |  |
 | ------- |
